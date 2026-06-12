@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hospital Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Hospital Management System</h1>
+
+<!-- Register -->
+
+<h2>Register User</h2>
+
+<input id="reg_username" placeholder="Username">
+<input id="reg_email" placeholder="Email">
+<input id="reg_password" placeholder="Password">
+
+<button onclick="registerUser()">
+Register
+</button>
+
+<hr>
+
+<!-- Login -->
+
+<h2>Login User</h2>
+
+<input id="login_email" placeholder="Email">
+<input id="login_password" placeholder="Password">
+
+<button onclick="loginUser()">
+Login
+</button>
+
+<hr>
+
+<!-- Patient -->
+
+<h2>Add Patient</h2>
+
+<input id="patient_name" placeholder="Name">
+<input id="patient_age" placeholder="Age">
+<input id="patient_gender" placeholder="Gender">
+<input id="patient_phone" placeholder="Phone">
+<input id="patient_address" placeholder="Address">
+
+<button onclick="addPatient()">
+Add Patient
+</button>
+
+<hr>
+
+<!-- Doctor -->
+
+<h2>Add Doctor</h2>
+
+<input id="doctor_name" placeholder="Doctor Name">
+<input id="doctor_specialization" placeholder="Specialization">
+<input id="doctor_phone" placeholder="Phone">
+<input id="doctor_email" placeholder="Email">
+
+<button onclick="addDoctor()">
+Add Doctor
+</button>
+
+<hr>
+
+<!-- Appointment -->
+
+<h2>Book Appointment</h2>
+
+<input id="patient_id" placeholder="Patient ID">
+<input id="doctor_id" placeholder="Doctor ID">
+<input id="appointment_date"
+placeholder="2026-06-20T10:00:00">
+
+<button onclick="addAppointment()">
+Book Appointment
+</button>
+
+<hr>
+
+<div id="result"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

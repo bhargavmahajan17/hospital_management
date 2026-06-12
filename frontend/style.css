@@ -1,0 +1,25 @@
+body{
+    font-family: Arial;
+    margin: 30px;
+}
+
+input{
+    display:block;
+    margin:5px;
+    padding:8px;
+    width:300px;
+}
+
+button{
+    padding:8px 15px;
+    margin-top:5px;
+}
+
+h1{
+    color:darkblue;
+}
+
+#result{
+    margin-top:20px;
+    color:green;
+}
