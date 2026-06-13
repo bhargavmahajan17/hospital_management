@@ -1,4 +1,4 @@
-const API = "http://127.0.0.1:8001";
+const API = "http://15.135.111.117:8000";
 
 async function registerUser() {
 
